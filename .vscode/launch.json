@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Yuumi 파일 실행 (F5)",
+      "type": "extensionHost",
+      "request": "launch",
+      "preLaunchTask": "Yuumi 실행", 
+      "internalConsoleOptions": "neverOpen"
+    }
+  ]
+}
